@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/* Tailwind v4 的新標準：在 @theme 區塊定義你的專屬顏色 🐾 */
+@theme {
+  --color-cat-primary: #ff8a65;   /* 虎斑橘 */
+  --color-cat-accent: #f48fb1;    /* 肉球粉 */
+  --color-cat-bg: #FAF3E1;        /* ✨ 這裡設定你要的背景色 ✨ */
+  --color-cat-text: #5d4037;      /* 深咖啡 */
+  --color-cat-subtext: #a1887f;   /* 淺咖啡 */
+}
+
+/* 基礎重置 */
+@layer base {
+  body {
+    @apply m-0 p-0 antialiased;
+  }
+}
